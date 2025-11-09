@@ -1,0 +1,64 @@
+{
+	"bg": {
+		"frame": {
+			"x": 0,
+			"y": 0,
+			"width": 375,
+			"height": 667
+		},
+		"subLayerNames": []
+	},
+	"flat": {
+		"frame": {
+			"x": 20,
+			"y": 130,
+			"width": 90,
+			"height": 90
+		},
+		"subLayerNames": []
+	},
+	"block": {
+		"frame": {
+			"x": 130,
+			"y": 20,
+			"width": 90,
+			"height": 90
+		},
+		"subLayerNames": []
+	},
+	"some23layer": {
+		"frame": {
+			"x": 130,
+			"y": 130,
+			"width": 90,
+			"height": 90
+		},
+		"subLayerNames": []
+	},
+	"ScreenA": {
+		"frame": {
+			"x": 0,
+			"y": 0,
+			"width": 375,
+			"height": 667
+		},
+		"subLayerNames": [
+			"bg",
+			"flat",
+			"block",
+			"block",
+			"some23layer"
+		]
+	},
+	"ScreenB": {
+		"frame": {
+			"x": 475,
+			"y": 0,
+			"width": 375,
+			"height": 667
+		},
+		"subLayerNames": [
+			"bg"
+		]
+	}
+}

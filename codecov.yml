@@ -1,0 +1,7 @@
+codecov:
+  branch: master
+  strict_yaml_branch: master
+
+coverage:
+  precision: 1
+  range: 40..95
